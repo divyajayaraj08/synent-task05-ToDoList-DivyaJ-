@@ -35,7 +35,7 @@ A simple and interactive To-Do List web application that allows users to manage 
 1. Clone the repository:
 
 
-git clone https://github.com/your-username/synent-task5-todoapp-yourname.git
+git clone https://github.com/divyajayaraj08/synent-task05-ToDoList-DivyaJ-.git
 
 
 2. Open the project folder
