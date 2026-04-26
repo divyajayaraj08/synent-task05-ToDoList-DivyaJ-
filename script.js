@@ -1,21 +1,14 @@
-// State Management
 let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
-
-// DOM Elements
 const taskInput = document.getElementById('task-input');
 const addBtn = document.getElementById('add-btn');
 const taskList = document.getElementById('task-list');
 const taskCount = document.getElementById('task-count');
 const dateDisplay = document.getElementById('date-display');
 const clearCompletedBtn = document.getElementById('clear-completed');
-
-// Initialize
 document.addEventListener('DOMContentLoaded', () => {
     updateDate();
     renderTasks();
 });
-
-// Functions
 function updateDate() {
     const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
     dateDisplay.textContent = new Date().toLocaleDateString(undefined, options);
@@ -89,8 +82,6 @@ function updateStats() {
 function saveToLocal() {
     localStorage.setItem('tasks', JSON.stringify(tasks));
 }
-
-// Event Listeners
 addBtn.addEventListener('click', addTask);
 
 taskInput.addEventListener('keypress', (e) => {
@@ -100,8 +91,6 @@ taskInput.addEventListener('keypress', (e) => {
 });
 
 clearCompletedBtn.addEventListener('click', clearCompleted);
-
-// Optional: Add a subtle animation on page load for the input
 taskInput.addEventListener('focus', () => {
     taskInput.parentElement.style.transform = 'scale(1.02)';
 }, true);
