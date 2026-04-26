@@ -72,7 +72,7 @@ git clone https://github.com/your-username/synent-task5-todoapp-yourname.git
 
 👉 Add your repository link here
 
-
+https://github.com/divyajayaraj08/synent-task05-ToDoList-DivyaJ-.git
 
 ## 🙋‍♀️ Author
 
