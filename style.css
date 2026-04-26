@@ -27,8 +27,6 @@ body {
     align-items: center;
     overflow: hidden;
 }
-
-/* Background Blobs */
 .background-blobs {
     position: fixed;
     top: 0;
@@ -76,8 +74,6 @@ body {
     from { transform: translate(0, 0) scale(1); }
     to { transform: translate(100px, 50px) scale(1.2); }
 }
-
-/* App Container */
 .app-container {
     background: var(--card-bg);
     backdrop-filter: blur(12px);
@@ -114,8 +110,6 @@ h1 {
     font-size: 0.9rem;
     font-weight: 300;
 }
-
-/* Input Section */
 .input-section {
     margin-bottom: 2rem;
 }
@@ -166,8 +160,6 @@ input[type="text"]:focus {
 #add-btn:active {
     transform: scale(0.95);
 }
-
-/* Task List */
 .list-section {
     max-height: 350px;
     overflow-y: auto;
@@ -302,8 +294,6 @@ footer {
     background: rgba(255, 255, 255, 0.05);
     color: var(--text-main);
 }
-
-/* Responsive */
 @media (max-width: 480px) {
     .app-container {
         padding: 1.5rem;
